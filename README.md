@@ -1,0 +1,1 @@
+# GadaiKu-Android.
